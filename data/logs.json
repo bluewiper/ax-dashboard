@@ -3337,5 +3337,12 @@
     "memo": "",
     "source": "claude-code",
     "at": "2026-12-03T10:05:37.041Z"
+  },
+  {
+    "date": "2026-12-03",
+    "skill": "databricks:databricks-data-discovery",
+    "memo": "",
+    "source": "claude-code",
+    "at": "2026-12-03T10:05:47.238Z"
   }
 ]
